@@ -1,0 +1,112 @@
+{
+  "item": {
+    "id": "io.github.wildchiken.inkblocks",
+    "restype": "quick_app",
+    "name": "墨团消消块",
+    "description": "6×6 棋盘上摆方块，填满一行或一列就消掉。连着消分更高，三块都放不下这一局结束。\n\n【无尽】主玩法，冲最高分。发牌会看你的处境：快满了给你翻盘的机会，太顺了就收紧一点。\n【成就】35 档成就、每天三个小任务，攒够了解锁方块配色。\n【闯关】另有 150 关由浅到深，把带圈的小墨团救出来。\n\n按下出虚影，按着能挪，再点一下放下。第一次玩有两小课带着做。\n\n免费，没有广告和内购，不用联网。",
+    "preview": [
+      "media/preview1.png",
+      "media/preview2.png",
+      "media/preview3.png",
+      "media/preview4.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Oi",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "反馈问题",
+      "url": "https://github.com/Wildchiken/InkBlocks_AstroBox_Release/issues",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.watch.rpk",
+      "versionCode": 12
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.watch.rpk",
+      "versionCode": 12
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.watch.rpk",
+      "versionCode": 12
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.band.rpk",
+      "versionCode": 12
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.band.rpk",
+      "versionCode": 12
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.pro.rpk",
+      "versionCode": 12
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.band.rpk",
+      "versionCode": 12
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.band.rpk",
+      "versionCode": 12
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.band.rpk",
+      "versionCode": 12
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.pro.rpk",
+      "versionCode": 12
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.round.rpk",
+      "versionCode": 12
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.round.rpk",
+      "versionCode": 12
+    },
+    "xmws441": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.round.rpk",
+      "versionCode": 12
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.round.rpk",
+      "versionCode": 12
+    },
+    "xmws541": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.round.rpk",
+      "versionCode": 12
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/io.github.wildchiken.inkblocks.release.1.0.0.round.rpk",
+      "versionCode": 12
+    }
+  },
+  "ext": {}
+}
